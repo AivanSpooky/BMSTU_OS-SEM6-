@@ -1,0 +1,1 @@
+savedcmd_/home/ivan/Desktop/VFS/myfs.ko := ld -r -m elf_x86_64 -z noexecstack --no-warn-rwx-segments --build-id=sha1  -T scripts/module.lds -o /home/ivan/Desktop/VFS/myfs.ko /home/ivan/Desktop/VFS/myfs.o /home/ivan/Desktop/VFS/myfs.mod.o

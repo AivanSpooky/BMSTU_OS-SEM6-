@@ -1,0 +1,1 @@
+rm time/*.txt thread/*.txt epoll/*.txt 2> /dev/null

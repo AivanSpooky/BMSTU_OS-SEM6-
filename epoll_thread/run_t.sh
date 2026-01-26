@@ -1,0 +1,1 @@
+./tserver & ./client 500 && echo "DONE Thread server"

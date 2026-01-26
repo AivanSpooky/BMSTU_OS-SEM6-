@@ -1,0 +1,20 @@
+./server
+cwd: /home/ivan/Desktop/BMSTU_OS-SEM6-/b/p2
+exe: /home/ivan/Desktop/BMSTU_OS-SEM6-/b/p2/server
+
+FILE DESCRIPTORS
+0 -> /dev/pts/2
+1 -> /dev/pts/2
+2 -> /dev/pts/2
+3 -> socket:[18223]
+4 -> socket:[18376]
+5 -> socket:[18377]
+7 -> socket:[18366]
+15 -> anon_inode:inotify
+root: /
+
+THREADS (User TID -> Kernel TID)
+2671 -> 2671
+2729 -> 2729
+2730 -> 2730
+2731 -> 2731

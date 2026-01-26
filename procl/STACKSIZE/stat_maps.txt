@@ -1,0 +1,96 @@
+===== STAT INFO =====
+pid  3645
+comm  (server)
+state  S
+ppid  2406
+pgrp  3645
+session  2406
+tty_nr  34818
+tpgid  3645
+flags  4194304
+minflt  108
+cminflt  0
+majflt  0
+cmajflt  0
+utime  0
+stime  2
+cutime  0
+cstime  0
+priority  20
+nice  0
+num_threads  4
+itrealvalue  0
+starttime  195950
+vsize  71630848 (68.31 MB) (17488 pages)
+rss  448 (1.75 MB)
+rsslim  18446744073709551615
+startcode  96191065292800
+endcode  96191065296361
+startstack  140722127898432
+kstkesp  0
+kstkeip  0
+signal  0
+blocked  0
+sigignore  0
+sigcatch  2
+wchan  0
+nswap  0
+cnswap  0
+exit_signal  17
+processor  2
+rt_priority  0
+policy  0
+delayacct_blkio_ticks  0
+guest_time  0
+cguest_time  0
+start_data  96191065304280
+end_data  96191065305198
+start_brk  96191695118336
+arg_start  140722127900391
+arg_end  140722127900400
+env_start  140722127900400
+env_end  140722127904751
+exit_code  0
+
+
+===== MAPS INFO =====
+address                   n_pages  perms  offset  dev   inode                 pathname
+577c3a46f000-577c3a470000  1        r--p  00000000  08:01  537324                      /home/ivan/Desktop/BMSTU_OS-SEM6-/b/p2/server
+577c3a470000-577c3a471000  1        r-xp  00001000  08:01  537324                      /home/ivan/Desktop/BMSTU_OS-SEM6-/b/p2/server
+577c3a471000-577c3a472000  1        r--p  00002000  08:01  537324                      /home/ivan/Desktop/BMSTU_OS-SEM6-/b/p2/server
+577c3a472000-577c3a473000  1        r--p  00002000  08:01  537324                      /home/ivan/Desktop/BMSTU_OS-SEM6-/b/p2/server
+577c3a473000-577c3a474000  1        rw-p  00003000  08:01  537324                      /home/ivan/Desktop/BMSTU_OS-SEM6-/b/p2/server
+577c5fd16000-577c5fd37000  33       rw-p  00000000  00:00  0                           [heap]
+737058000000-737058021000  33       rw-p  00000000  00:00  0  
+737058021000-73705c000000  16351    ---p  00000000  00:00  0  
+73705dcd0000-73705dcd4000  4        r--p  00000000  08:01  264221                      /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+73705dcd4000-73705dcf8000  36       r-xp  00004000  08:01  264221                      /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+73705dcf8000-73705dcfc000  4        (null)  (null)  (null)  (null)  
+r-p  0        00028000  08:01  264221  /usr/lib/x86_64-linux-gnu/libgcc_s.so.1  
+73705dcfc000-73705dcfd000  1        r--p  0002b000  08:01  264221                      /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+73705dcfd000-73705dcfe000  1        rw-p  0002c000  08:01  264221                      /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+73705dcfe000-73705dcff000  1        ---p  00000000  00:00  0  
+73705dcff000-73705dd7f000  128      rw-p  00000000  00:00  0  
+73705dd7f000-73705dd80000  1        ---p  00000000  00:00  0  
+73705dd80000-73705de00000  128      rw-p  00000000  00:00  0  
+73705de00000-73705de28000  40       r--p  00000000  08:01  265996                      /usr/lib/x86_64-linux-gnu/libc.so.6
+73705de28000-73705dfb0000  392      r-xp  00028000  08:01  265996                      /usr/lib/x86_64-linux-gnu/libc.so.6
+73705dfb0000-73705dfff000  79       r--p  001b0000  08:01  265996                      /usr/lib/x86_64-linux-gnu/libc.so.6
+73705dfff000-73705e003000  4        r--p  001fe000  08:01  265996                      /usr/lib/x86_64-linux-gnu/libc.so.6
+73705e003000-73705e005000  2        rw-p  00202000  08:01  265996                      /usr/
+lib/x86_64-linux  0        (null)  (null)  (null)  (null)  
+73705e005000-73705e012000  13       rw-p  00000000  00:00  0  
+73705e032000-73705e033000  1        ---p  00000000  00:00  0  
+73705e033000-73705e0b3000  128      rw-p  00000000  00:00  0  
+73705e0b3000-73705e0b6000  3        rw-p  00000000  00:00  0  
+73705e0cc000-73705e0ce000  2        rw-p  00000000  00:00  0  
+73705e0ce000-73705e0cf000  1        r--p  00000000  08:01  265993                      /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+73705e0cf000-73705e0fa000  43       r-xp  00001000  08:01  265993                      /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+73705e0fa000-73705e104000  10       r--p  0002c000  08:01  265993                      /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+73705e104000-73705e106000  2        r--p  00036000  08:01  265993                      /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+73705e106000-73705e108000  2        rw-p  00038000  08:01  265993                      /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7ffc6c700000-7ffc6c722000  34       rw-p  00000000  00:00  0                           [stack]
+7ffc6c7c9000-7ffc6c7cd000  4        r--p  00000000  00:00  0                     
+      [vvar]
+7ffc6c7cd000-7ffc6c7cf000  2        r-xp  00000000  00:00  0                           [vdso]
+ffffffffff600000-ffffffffff601000  1        --xp  00000000  00:00  0                   [vsyscall]

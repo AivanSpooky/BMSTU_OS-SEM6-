@@ -1,0 +1,1 @@
+savedcmd_/home/ivan/Desktop/fseq/fortune_single.ko := ld -r -m elf_x86_64 -z noexecstack --no-warn-rwx-segments --build-id=sha1  -T scripts/module.lds -o /home/ivan/Desktop/fseq/fortune_single.ko /home/ivan/Desktop/fseq/fortune_single.o /home/ivan/Desktop/fseq/fortune_single.mod.o

@@ -1,0 +1,6 @@
+sudo insmod fortune.ko
+ps -ajx
+echo "18" > /proc/fortuneLink
+cat /proc/fortuneLink
+sudo dmesg | grep '+ fortune_pid'
+sudo rmmod fortune.ko

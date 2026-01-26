@@ -1,0 +1,1 @@
+savedcmd_/home/ivan/Desktop/seqfile/fortune_pid_seq.mod := printf '%s\n'   fortune_pid_seq.o | awk '!x[$$0]++ { print("/home/ivan/Desktop/seqfile/"$$0) }' > /home/ivan/Desktop/seqfile/fortune_pid_seq.mod

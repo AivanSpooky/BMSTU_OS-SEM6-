@@ -1,0 +1,27 @@
+make
+
+sudo insmod myfs.ko
+
+cat /proc/filesystems | grep MYFS
+
+mkdir directory
+touch image
+
+sudo mount -o loop -t MYFS ./image ./directory
+
+mount | grep MYFS
+
+cat /proc/mounts | grep MYFS
+
+dmesg | tail -20
+
+ls -ail ./directory
+
+sudo umount ./directory
+
+sudo rmmod myfs
+
+make clean
+rm -rf directory image
+
+
